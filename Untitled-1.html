@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bem-Estar & Inspiração</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Estilos personalizados para fontes e transições suaves */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Efeito de scroll suave */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-700">
+
+    <!-- Cabeçalho com Navegação -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-teal-600">Bem-Estar & Inspiração</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#dicas" class="text-gray-600 hover:text-teal-600 transition duration-300">Dicas Saudáveis</a>
+                <a href="#livros" class="text-gray-600 hover:text-teal-600 transition duration-300">Romances</a>
+                <a href="#biblia" class="text-gray-600 hover:text-teal-600 transition duration-300">Versículo do Dia</a>
+            </div>
+            <!-- Menu Mobile (Hamburguer) -->
+            <button id="mobile-menu-button" class="md:hidden">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Links do Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#dicas" class="block py-2 text-gray-600 hover:text-teal-600">Dicas Saudáveis</a>
+            <a href="#livros" class="block py-2 text-gray-600 hover:text-teal-600">Romances</a>
+            <a href="#biblia" class="block py-2 text-gray-600 hover:text-teal-600">Versículo do Dia</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section class="bg-teal-50 text-center py-20 px-6">
+            <h1 class="text-5xl text-teal-800 mb-4">Encontre seu Equilíbrio</h1>
+            <p class="text-lg text-teal-700 max-w-2xl mx-auto">Um espaço para cuidar do corpo, sonhar com boas histórias e fortalecer a alma.</p>
+        </section>
+
+        <!-- Seção de Dicas para Emagrecer -->
+        <section id="dicas" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl text-center text-gray-800 mb-12">Dicas para uma Vida mais Leve</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Card de Dica 1 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition duration-300">
+                        <div class="mb-4 text-teal-500">
+                             <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Hidrate-se</h3>
+                        <p class="text-gray-600">Beber água ao longo do dia é essencial para o metabolismo e a saciedade.</p>
+                    </div>
+                    <!-- Card de Dica 2 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition duration-300">
+                        <div class="mb-4 text-green-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M5.636 18.364a9 9 0 010-12.728m12.728 0a9 9 0 010 12.728m-9.9-2.829a5 5 0 010-7.07m7.072 0a5 5 0 010 7.07M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Prato Colorido</h3>
+                        <p class="text-gray-600">Quanto mais cores no seu prato, maior a variedade de nutrientes que você consome.</p>
+                    </div>
+                    <!-- Card de Dica 3 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition duration-300">
+                         <div class="mb-4 text-red-500">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Movimente-se</h3>
+                        <p class="text-gray-600">Encontre uma atividade física que te dê prazer. Caminhar, dançar, correr!</p>
+                    </div>
+                    <!-- Card de Dica 4 -->
+                    <div class="bg-white rounded-lg shadow-lg p-6 text-center transform hover:scale-105 transition duration-300">
+                        <div class="mb-4 text-indigo-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Durma Bem</h3>
+                        <p class="text-gray-600">Uma boa noite de sono regula hormônios importantes para o controle do peso.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Livros de Romance -->
+        <section id="livros" class="py-20 bg-rose-50">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl text-center text-gray-800 mb-12">Romances para Aquecer o Coração</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <!-- Card de Livro 1 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/fecdd3/4c0519?text=O+Jardim+Secreto" alt="Capa do livro O Jardim Secreto" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">O Jardim Secreto de Amelie</h3>
+                            <p class="text-gray-600">Uma história sobre recomeços, amizades inesperadas e um amor que floresce onde menos se espera.</p>
+                        </div>
+                    </div>
+                    <!-- Card de Livro 2 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/e9d5ff/581c87?text=Cartas+de+Verão" alt="Capa do livro Cartas de Verão" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">Cartas para um Verão</h3>
+                            <p class="text-gray-600">Dois jovens se conhecem através de cartas e descobrem que o amor verdadeiro não conhece distância.</p>
+                        </div>
+                    </div>
+                    <!-- Card de Livro 3 -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300">
+                        <img src="https://placehold.co/600x400/dbeafe/1e3a8a?text=A+Melodia" alt="Capa do livro A Melodia do Encontro" class="w-full h-56 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-2xl font-bold mb-2">A Melodia do Encontro</h3>
+                            <p class="text-gray-600">Uma musicista talentosa e um escritor recluso encontram um no outro a inspiração que faltava em suas vidas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Frases da Bíblia -->
+        <section id="biblia" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl text-gray-800 mb-6">Palavra de Fé para o seu Dia</h2>
+                <div class="bg-white max-w-3xl mx-auto rounded-xl shadow-2xl p-8 md:p-12 border-t-4 border-amber-400">
+                    <p id="versiculo-texto" class="text-2xl md:text-3xl italic text-gray-700 mb-4">"Carregando versículo..."</p>
+                    <p id="versiculo-referencia" class="text-lg font-semibold text-amber-600"></p>
+                </div>
+                <button id="novo-versiculo-btn" class="mt-8 bg-amber-500 text-white font-bold py-3 px-8 rounded-full hover:bg-amber-600 transition duration-300 shadow-lg">
+                    Pedir um Novo Versículo
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+        <p>&copy; 2024 Bem-Estar & Inspiração. Todos os direitos reservados.</p>
+        <p class="text-sm text-gray-400">Feito com ❤️ para você.</p>
+    </footer>
+
+    <script>
+        // Lógica para o menu mobile
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Lógica para o gerador de versículos
+        const versiculoTexto = document.getElementById('versiculo-texto');
+        const versiculoReferencia = document.getElementById('versiculo-referencia');
+        const novoVersiculoBtn = document.getElementById('novo-versiculo-btn');
+
+        const versiculos = [
+            { texto: "O Senhor é o meu pastor; de nada terei falta.", referencia: "Salmos 23:1" },
+            { texto: "Tudo posso naquele que me fortalece.", referencia: "Filipenses 4:13" },
+            { texto: "Porque sou eu que conheço os planos que tenho para vocês', diz o Senhor, 'planos de fazê-los prosperar e não de lhes causar dano, planos de dar-lhes esperança e um futuro.", referencia: "Jeremias 29:11" },
+            { texto: "O choro pode durar uma noite, mas a alegria vem pela manhã.", referencia: "Salmos 30:5" },
+            { texto: "Lancem sobre ele toda a sua ansiedade, porque ele tem cuidado de vocês.", referencia: "1 Pedro 5:7" },
+            { texto: "Deleite-se no Senhor, e ele atenderá aos desejos do seu coração.", referencia: "Salmos 37:4" }
+        ];
+
+        function mostrarNovoVersiculo() {
+            const indice = Math.floor(Math.random() * versiculos.length);
+            versiculoTexto.textContent = `"${versiculos[indice].texto}"`;
+            versiculoReferencia.textContent = versiculos[indice].referencia;
+        }
+
+        // Mostra um versículo assim que a página carrega
+        document.addEventListener('DOMContentLoaded', mostrarNovoVersiculo);
+
+        // Adiciona o evento de clique ao botão
+        novoVersiculoBtn.addEventListener('click', mostrarNovoVersiculo);
+        
